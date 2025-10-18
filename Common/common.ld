@@ -1,0 +1,1 @@
+APP_FLASH_ORIGIN = 0x08008000;  /* początek obszaru aplikacji */
